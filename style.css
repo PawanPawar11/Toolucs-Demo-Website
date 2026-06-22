@@ -556,6 +556,90 @@ h1 {
 }
 
 /* ==========================
+   FOOTER
+========================== */
+
+.footer {
+    position: relative;
+
+    background: url("images/Footer.png") center center no-repeat;
+    background-size: 1200px auto;
+
+    padding: 100px 0 40px;
+    overflow: hidden;
+}
+
+.footer-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0, 0, 0, .72);
+}
+
+.footer-content {
+    position: relative;
+    z-index: 2;
+
+    width: min(1200px, 90%);
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.footer-logo {
+    background: url("images/logo.png") no-repeat center;
+    background-size: contain;
+
+    width: 320px;
+    height: 90px;
+
+    margin-bottom: 25px;
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 28px;
+
+    margin-bottom: 55px;
+}
+
+.footer-nav a {
+    color: #fff;
+    text-decoration: none;
+
+    font-size: 1.15rem;
+    transition: .3s;
+}
+
+.footer-nav a:hover {
+    opacity: .75;
+}
+
+.footer-tagline {
+    color: #fff;
+    font-size: 1.35rem;
+
+    margin-bottom: 12px;
+}
+
+.footer-love {
+    color: #fff;
+    font-size: 1.25rem;
+
+    margin-bottom: 40px;
+}
+
+.footer-copyright {
+    color: #d0d0d0;
+    font-size: 1rem;
+}
+
+/* ==========================
    RESPONSIVE
 ========================== */
 
@@ -751,6 +835,31 @@ h1 {
     .step-number {
         font-size: 3rem;
     }
+
+    .footer {
+        padding: 70px 0 35px;
+    }
+
+    .footer-logo {
+        width: 240px;
+        height: 70px;
+    }
+
+    .footer-nav {
+        gap: 18px 45px;
+    }
+
+    .footer-nav a {
+        font-size: 1rem;
+    }
+
+    .footer-tagline {
+        font-size: 1.1rem;
+    }
+
+    .footer-love {
+        font-size: 1.05rem;
+    }
 }
 
 @media (max-width:480px) {
@@ -900,5 +1009,51 @@ h1 {
 
     .section-5-card {
         padding: 24px 20px;
+    }
+
+    .footer {
+        padding: 60px 0 30px;
+    }
+
+    .footer-logo {
+        width: 220px;
+        height: 65px;
+
+        margin-bottom: 40px;
+    }
+
+    .footer-nav {
+        display: grid;
+
+        grid-template-columns: repeat(2, auto);
+
+        justify-content: center;
+
+        column-gap: 70px;
+        row-gap: 25px;
+
+        margin-bottom: 50px;
+    }
+
+    .footer-nav a {
+        font-size: 1.05rem;
+    }
+
+    .footer-tagline {
+        font-size: 1rem;
+        line-height: 1.6;
+
+        margin-bottom: 14px;
+    }
+
+    .footer-love {
+        font-size: 1rem;
+        line-height: 1.6;
+
+        margin-bottom: 55px;
+    }
+
+    .footer-copyright {
+        font-size: .9rem;
     }
 }
